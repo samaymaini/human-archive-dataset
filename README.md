@@ -25,31 +25,31 @@ Live page: https://samaymaini.github.io/human-archive-dataset/
 
 | Category | Hours | Share |
 |---|---:|---:|
-| Food and Beverage | 2,203 | 14.7% |
-| Sewing and Tailoring | 1,532 | 10.2% |
-| Warehousing and Logistics | 1,420 | 9.5% |
-| Textiles and Garments | 1,294 | 8.6% |
-| Residential | 1,160 | 7.7% |
-| Manufacturing | 943 | 6.3% |
-| Automobile | 913 | 6.1% |
-| Construction | 886 | 5.9% |
-| Agriculture and Farming | 842 | 5.6% |
-| Printing and Design | 627 | 4.2% |
-| Hospitality | 578 | 3.9% |
-| Handcraft & Woodwork | 412 | 2.7% |
-| Retail Trade | 410 | 2.7% |
-| Waste Management | 370 | 2.5% |
-| Sanitation Services | 365 | 2.4% |
-| Beauty and Grooming | 301 | 2.0% |
-| Repair and Servicing | 192 | 1.3% |
-| Horticulture | 154 | 1.0% |
-| Fitness and Sport | 152 | 1.0% |
-| Live Events and Entertainment | 102 | 0.7% |
-| Scientific Labs | 63 | 0.4% |
-| Energy and Utilities | 40 | 0.3% |
-| Offices | 31 | 0.2% |
+| Food and Beverage | 1,651 | 11.0% |
+| Sewing and Tailoring | 1,599 | 10.7% |
+| Warehousing and Logistics | 1,477 | 9.8% |
+| Textiles and Garments | 1,352 | 9.0% |
+| Residential | 1,214 | 8.1% |
+| Manufacturing | 979 | 6.5% |
+| Automobile | 952 | 6.3% |
+| Construction | 925 | 6.2% |
+| Agriculture and Farming | 880 | 5.9% |
+| Printing and Design | 655 | 4.4% |
+| Hospitality | 603 | 4.0% |
+| Handcraft & Woodwork | 429 | 2.9% |
+| Retail Trade | 427 | 2.8% |
+| Waste Management | 387 | 2.6% |
+| Sanitation Services | 380 | 2.5% |
+| Beauty and Grooming | 313 | 2.1% |
+| Repair and Servicing | 200 | 1.3% |
+| Horticulture | 161 | 1.1% |
+| Fitness and Sport | 158 | 1.1% |
+| Live Events and Entertainment | 106 | 0.7% |
+| Scientific Labs | 65 | 0.4% |
+| Energy and Utilities | 41 | 0.3% |
+| Offices | 33 | 0.2% |
 | Healthcare | 6 | 0.0% |
-| Data Centers and Networking | 5 | 0.0% |
+| Data Centers and Networking | 6 | 0.0% |
 | Other | 2 | 0.0% |
 
 ## Definitions
