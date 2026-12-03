@@ -13,7 +13,7 @@ Live page: https://samaymaini.github.io/human-archive-dataset/
 | Hours | 15,000 | 10,000 | 5,000 |
 | Clips and recordings | 3,597,783 | 2,635,016 | 962,767 |
 | Businesses | 641 | 433 | 350 |
-| Operators | 8,999 | 7,246 | 2,797 |
+| Operators | 9,199 | 7,246 | 2,997 |
 | Categories | 26 | 26 | 25 |
 | Environment types | 112 | 82 | 87 |
 | Distinct scenes | 5,812 | 3,560 | 2,802 |
